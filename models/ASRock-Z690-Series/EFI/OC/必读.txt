@@ -1,0 +1,7 @@
+如果你的是博通BCM94360的无线网，安装sonoma 14系统，使用此默认的config.plist即可！
+
+如果没有使用博通BCM94360无线网卡，一定要使用config_NoBCM.plist
+
+如果使用的是Intel无线网卡，请使用config_Intel Wifi.plist
+
+也就是无线网卡是哪种，就把哪个config_xxx.plist改名为config.plist

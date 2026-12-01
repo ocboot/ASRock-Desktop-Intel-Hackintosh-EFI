@@ -1,0 +1,126 @@
+{
+  "repo": "ASRock-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "ASRock Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASRock Desktop Intel (15 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "asrock"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/ASRock/B150",
+      "slug": "asrock-b150-series-efi",
+      "title_en": "ASRock B150 Series",
+      "folder": "ASRock-B150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/B365",
+      "slug": "asrock-b365-series-efi",
+      "title_en": "ASRock B365 Series",
+      "folder": "ASRock-B365-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/B560",
+      "slug": "asrock-b560-series-efi",
+      "title_en": "ASRock B560 Series",
+      "folder": "ASRock-B560-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/B660",
+      "slug": "asrock-b660-series-efi",
+      "title_en": "ASRock B660 Series",
+      "folder": "ASRock-B660-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/B75",
+      "slug": "asrock-b75-series-efi",
+      "title_en": "ASRock B75 Series",
+      "folder": "ASRock-B75-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/B85",
+      "slug": "asrock-b85-series-efi",
+      "title_en": "ASRock B85 Series",
+      "folder": "ASRock-B85-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/C236",
+      "slug": "asrock-c236-series-efi",
+      "title_en": "ASRock C236 Series",
+      "folder": "ASRock-C236-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/H110",
+      "slug": "asrock-h110-series-efi",
+      "title_en": "ASRock H110 Series",
+      "folder": "ASRock-H110-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/H610",
+      "slug": "asrock-h610-series-efi",
+      "title_en": "ASRock H610 Series",
+      "folder": "ASRock-H610-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z370",
+      "slug": "asrock-z370-series-efi",
+      "title_en": "ASRock Z370 Series",
+      "folder": "ASRock-Z370-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z390",
+      "slug": "asrock-z390-series-efi",
+      "title_en": "ASRock Z390 Series",
+      "folder": "ASRock-Z390-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z490",
+      "slug": "asrock-z490-series-efi",
+      "title_en": "ASRock Z490 Series",
+      "folder": "ASRock-Z490-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z690",
+      "slug": "asrock-z690-series-efi",
+      "title_en": "ASRock Z690 Series",
+      "folder": "ASRock-Z690-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z87",
+      "slug": "asrock-z87-series-efi",
+      "title_en": "ASRock Z87 Series",
+      "folder": "ASRock-Z87-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASRock/Z97",
+      "slug": "asrock-z97-series-efi",
+      "title_en": "ASRock Z97 Series",
+      "folder": "ASRock-Z97-Series",
+      "version": "1.0.8"
+    }
+  ]
+}
