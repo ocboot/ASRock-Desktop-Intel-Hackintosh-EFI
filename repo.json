@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "ASRock Desktop Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASRock Desktop Intel (15 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for ASRock Desktop Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
