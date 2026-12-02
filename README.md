@@ -17,21 +17,21 @@
 
 ## Supported Models
 
-- **ASRock B150 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B150-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b150-series-efi/)
-- **ASRock B365 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B365-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b365-series-efi/)
-- **ASRock B560 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B560-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b560-series-efi/)
-- **ASRock B660 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B660-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b660-series-efi/)
-- **ASRock B75 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B75-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b75-series-efi/)
-- **ASRock B85 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B85-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b85-series-efi/)
-- **ASRock C236 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-C236-Series-EFI.7z) · [Details](https://ocboot.com/asrock-c236-series-efi/)
-- **ASRock H110 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-H110-Series-EFI.7z) · [Details](https://ocboot.com/asrock-h110-series-efi/)
-- **ASRock H610 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-H610-Series-EFI.7z) · [Details](https://ocboot.com/asrock-h610-series-efi/)
-- **ASRock Z370 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z370-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z370-series-efi/)
-- **ASRock Z390 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z390-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z390-series-efi/)
-- **ASRock Z490 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z490-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z490-series-efi/)
-- **ASRock Z690 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z690-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z690-series-efi/)
-- **ASRock Z87 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z87-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z87-series-efi/)
-- **ASRock Z97 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z97-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z97-series-efi/)
+- **ASRock B150 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B150-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b150-series-hackintosh-efi/)
+- **ASRock B365 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B365-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b365-series-hackintosh-efi/)
+- **ASRock B560 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B560-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b560-series-hackintosh-efi/)
+- **ASRock B660 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B660-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b660-series-hackintosh-efi/)
+- **ASRock B75 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B75-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b75-series-hackintosh-efi/)
+- **ASRock B85 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-B85-Series-EFI.7z) · [Details](https://ocboot.com/asrock-b85-series-hackintosh-efi/)
+- **ASRock C236 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-C236-Series-EFI.7z) · [Details](https://ocboot.com/asrock-c236-series-hackintosh-efi/)
+- **ASRock H110 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-H110-Series-EFI.7z) · [Details](https://ocboot.com/asrock-h110-series-hackintosh-efi/)
+- **ASRock H610 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-H610-Series-EFI.7z) · [Details](https://ocboot.com/asrock-h610-series-hackintosh-efi/)
+- **ASRock Z370 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z370-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z370-series-hackintosh-efi/)
+- **ASRock Z390 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z390-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z390-series-hackintosh-efi/)
+- **ASRock Z490 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z490-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z490-series-hackintosh-efi/)
+- **ASRock Z690 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z690-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z690-series-hackintosh-efi/)
+- **ASRock Z87 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z87-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z87-series-hackintosh-efi/)
+- **ASRock Z97 Series** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-Intel-Hackintosh-EFI/releases/download/latest/ASRock-Z97-Series-EFI.7z) · [Details](https://ocboot.com/asrock-z97-series-hackintosh-efi/)
 
 ## Installation Guide
 
